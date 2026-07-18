@@ -1,0 +1,5 @@
+bin/
+build/
+*.o
+*.sf2
+.DS_Store
